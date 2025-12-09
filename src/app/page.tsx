@@ -1,4 +1,5 @@
 import FeturedCourse from "@/components/FeturedCourse";
+import Footer from "@/components/Fouter";
 import HeroSction from "@/components/HeroSction";
 import Instractor from "@/components/Instractor";
 import TasimorlCards from "@/components/TasimorlCards";
@@ -15,6 +16,7 @@ export default function Home() {
       <TasimorlCards/>
       <Webinare/>
       <Instractor/>
+      <Footer/>
     </main>
   );
 }
